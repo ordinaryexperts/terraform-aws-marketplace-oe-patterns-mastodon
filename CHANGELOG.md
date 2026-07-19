@@ -1,5 +1,9 @@
 # Unreleased
 
+# 2.5.0
+
+* Upgrading to OE Mastodon Pattern 2.5.0 (Mastodon version 4.6.3)
+
 # 2.4.0
 
 * Upgrading to OE Mastodon Pattern 2.4.0 (Mastodon version 4.5.9)

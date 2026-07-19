@@ -11,7 +11,7 @@ terraform {
 resource "aws_cloudformation_stack" "oe_patterns_mastodon" {
   name = var.stack_name
 
-  template_url = "https://awsmp-cft-211125678794-1707910187780.s3.us-east-1.amazonaws.com/98e35831-fd43-466c-960f-883cb6b2f2d6/98e35831-fd43-466c-960f-883cb6b2f2d6/template.yaml"
+  template_url = "https://awsmp-cft-053155443450-1579814207723.s3.us-east-1.amazonaws.com/0357291d-8f41-49c0-9cd8-afe4262dc27c/0357291d-8f41-49c0-9cd8-afe4262dc27c/template.yaml"
 
   capabilities = ["CAPABILITY_NAMED_IAM"]
 
