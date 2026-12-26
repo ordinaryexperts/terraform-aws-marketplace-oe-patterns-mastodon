@@ -1,5 +1,13 @@
 # Unreleased
 
+# 2.8.0
+
+* Upgrading to OE Mastodon Pattern 2.8.0 (Mastodon version 4.6.14)
+* The pattern AMI is now Debian 13 (trixie) instead of Ubuntu 24.04; the SSH user for `asg_key_name` is now `admin` (was `ubuntu`)
+* The pattern now waits for the Redis endpoint at boot, and the Aurora PostgreSQL engine moves from 15.13 to 15.19 (in-place upgrade on stack update; plan a maintenance window)
+* No module variable or output changes (the template only renames its AMI parameter to `AsgAmiIdv280`, which the module leaves at its default)
+* Tests: use the current test-account ACM certificate
+
 # 2.7.0
 
 * Upgrading to OE Mastodon Pattern 2.7.0 (Mastodon version 4.6.6)
