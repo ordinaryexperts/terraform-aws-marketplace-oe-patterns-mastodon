@@ -12,7 +12,7 @@ run "provision_mastodon" {
   command = apply
 
   variables {
-    alb_certificate_arn = "arn:aws:acm:us-east-1:343218188409:certificate/187aa7df-4e38-4e24-892b-f0c87a5beb44"
+    alb_certificate_arn = "arn:aws:acm:us-east-1:343218188409:certificate/55a415cc-9213-4fbe-82f3-f23bdf98cd3e"
     alb_ingress_cidr = "0.0.0.0/0"
     dns_hostname = "${run.setup_tests.stack_prefix}-mastodon-test.test.patterns.ordinaryexperts.com"
     dns_route53_hosted_zone_name = "test.patterns.ordinaryexperts.com"
